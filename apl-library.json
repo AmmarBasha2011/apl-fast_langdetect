@@ -1,0 +1,20 @@
+{
+  "name": "fast_langdetect",
+  "package": "fast-langdetect",
+  "version": "1.0.0",
+  "title": "مكتبة fast_langdetect — مكتبة fast_langdetect للغة APL للغة APL",
+  "description": "مكتبة fast_langdetect للغة APL. كلمات عربية للغة APL تلف حزمة fast_langdetect.",
+  "entry": "fast_langdetect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fast-langdetect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fast_langdetect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fast_langdetect"
+}
