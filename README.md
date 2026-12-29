@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة fast_langdetect للغة APL
 
 مكتبة fast_langdetect للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fast_langdetect`.
